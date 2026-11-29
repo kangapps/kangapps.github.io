@@ -951,6 +951,20 @@ img {
     color:var(--secondary);
     font-size:14px
 }
+.platform-downloads {
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:12px;
+    margin-top:18px
+}
+.platform-downloads .action-link {
+    min-height:42px
+}
+.platform-checksum {
+    color:var(--secondary);
+    font-size:13px
+}
 .platform-status {
     display:inline-block;
     margin-top:18px;
