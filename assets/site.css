@@ -277,6 +277,52 @@ img {
     color:var(--muted);
     font-size:12px
 }
+.desktop-platforms {
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+.desktop-platform {
+    position:relative;
+    display:flex;
+    min-width:70px;
+    height:58px;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:4px;
+    border:1px solid var(--line);
+    border-radius:14px;
+    color:var(--ink);
+    font-size:11px;
+    font-weight:600;
+    transition:border-color 150ms ease,background-color 150ms ease;
+}
+.desktop-platform svg {
+    width:20px;
+    height:20px;
+    fill:none;
+    stroke:currentColor;
+    stroke-width:1.8;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+}
+.desktop-platform.is-current {
+    border:2px solid #5b8def;
+    background:rgba(91,141,239,.08);
+}
+.desktop-platform.is-current::before {
+    content:"YOUR OS";
+    position:absolute;
+    top:-9px;
+    padding:2px 8px;
+    border-radius:999px;
+    background:#5b8def;
+    color:#fff;
+    font-size:8px;
+    font-weight:700;
+    letter-spacing:.04em;
+}
 .app-meta .external-mark {
     color:var(--accent)
 }
