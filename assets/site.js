@@ -34,7 +34,7 @@
   const platform = (navigator.userAgentData?.platform || navigator.platform || navigator.userAgent || "").toLowerCase();
   const currentOS = /mac|darwin/.test(platform) ? "macos" : /win/.test(platform) ? "windows" : /linux|x11/.test(platform) ? "linux" : null;
   if (currentOS) {
-    document.querySelectorAll('.desktop-platform[data-os="' + currentOS + '"]').forEach((item) => {
+    document.querySelectorAll('.desktop-platform[data-os="' + currentOS + '"]:not(.is-planned)').forEach((item) => {
       item.classList.add("is-current");
       item.setAttribute("aria-current", "true");
     });

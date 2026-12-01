@@ -307,6 +307,14 @@ img {
     stroke-linecap:round;
     stroke-linejoin:round;
 }
+.desktop-platform.is-planned {
+    height:68px;
+    opacity:.68;
+}
+.desktop-platform small {
+    font-size:8px;
+    font-weight:500;
+}
 .desktop-platform.is-current {
     border:2px solid #5b8def;
     background:rgba(91,141,239,.08);
